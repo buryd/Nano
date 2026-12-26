@@ -32,3 +32,7 @@ The analyzer sends a small RF signal from PORT1 and measures reflection (S11) an
 3. Display S11 as SWR.
 4. Connect the antenna to PORT1 and leave PORT2 empty.
 5. Read the lowest SWR and the frequency of that dip.
+
+## Chat log
+
+The conversation that produced these notes is in [CHAT.md](CHAT.md).
